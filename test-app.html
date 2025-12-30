@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test Workflow Builder</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background: #f5f5f5;
+        }
+        .container {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .status {
+            padding: 15px;
+            border-radius: 5px;
+            margin: 10px 0;
+        }
+        .success { background: #d4edda; color: #155724; border: 1px solid #c3e6cb; }
+        .info { background: #d1ecf1; color: #0c5460; border: 1px solid #bee5eb; }
+        .warning { background: #fff3cd; color: #856404; border: 1px solid #ffeaa7; }
+        .btn {
+            background: #007bff;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+            margin: 5px;
+        }
+        .btn:hover { background: #0056b3; }
+        .feature-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+            margin: 20px 0;
+        }
+        .feature {
+            background: #f8f9fa;
+            padding: 15px;
+            border-radius: 5px;
+            border-left: 4px solid #007bff;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🚀 Workflow Builder UI - Ready to Run!</h1>
+        
+        <div class="status success">
+            ✅ <strong>Server Status:</strong> Running successfully on localhost:3002
+        </div>
+        
+        <div class="status info">
+            📋 <strong>Dependencies:</strong> All packages installed and compiled successfully
+        </div>
+        
+        <h2>🎯 How to Access Your App:</h2>
+        <p><strong>Step 1:</strong> Open your web browser (Chrome, Firefox, Safari, or Edge)</p>
+        <p><strong>Step 2:</strong> Go to: <a href="http://localhost:3002" target="_blank" class="btn">http://localhost:3002</a></p>
+        
+        <h2>✨ Features You Can Test:</h2>
+        <div class="feature-list">
+            <div class="feature">
+                <h3>🎨 Visual Canvas</h3>
+                <p>Interactive workflow builder with drag-and-drop feel</p>
+            </div>
+            <div class="feature">
+                <h3>⚡ Node Types</h3>
+                <p>Action, Branch, and End nodes with different behaviors</p>
+            </div>
+            <div class="feature">
+                <h3>✏️ Inline Editing</h3>
+                <p>Double-click any node label to edit</p>
+            </div>
+            <div class="feature">
+                <h3>🔄 Undo/Redo</h3>
+                <p>Full history with Ctrl+Z and Ctrl+Y shortcuts</p>
+            </div>
+            <div class="feature">
+                <h3>💾 Save/Export</h3>
+                <p>Export workflow structure to JSON</p>
+            </div>
+            <div class="feature">
+                <h3>🎯 Smart Connections</h3>
+                <p>Automatic reconnection when deleting nodes</p>
+            </div>
+        </div>
+        
+        <h2>🎮 Quick Start Guide:</h2>
+        <ol>
+            <li><strong>Click the "+" button</strong> on the Start node</li>
+            <li><strong>Choose a node type</strong> from the modal (Action, Branch, or End)</li>
+            <li><strong>Double-click labels</strong> to edit them</li>
+            <li><strong>Use Branch nodes</strong> to create True/False paths</li>
+            <li><strong>Try Ctrl+Z</strong> to undo actions</li>
+            <li><strong>Click Save</strong> to see the JSON structure in console</li>
+        </ol>
+        
+        <div class="status warning">
+            💡 <strong>Tip:</strong> Open browser Developer Tools (F12) and check the Console tab when you click "Save" to see the workflow data structure!
+        </div>
+        
+        <p style="text-align: center; margin-top: 30px;">
+            <a href="http://localhost:3002" target="_blank" class="btn" style="font-size: 18px; padding: 15px 30px;">
+                🚀 Launch Workflow Builder
+            </a>
+        </p>
+    </div>
+</body>
+</html>

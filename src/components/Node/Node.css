@@ -1,0 +1,237 @@
+.node-container {
+  position: relative;
+  display: inline-block;
+}
+
+.node {
+  background: white;
+  border: 2px solid #e1e5e9;
+  border-radius: 12px;
+  padding: 16px;
+  min-width: 180px;
+  max-width: 220px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: all 0.2s ease;
+  cursor: pointer;
+  position: relative;
+}
+
+.node:hover {
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+  transform: translateY(-2px);
+}
+
+.node-start {
+  border-color: #28a745;
+  background: linear-gradient(135deg, #d4edda 0%, #c3e6cb 100%);
+}
+
+.node-action {
+  border-color: #007bff;
+  background: linear-gradient(135deg, #d1ecf1 0%, #bee5eb 100%);
+}
+
+.node-branch {
+  border-color: #ffc107;
+  background: linear-gradient(135deg, #fff3cd 0%, #ffeaa7 100%);
+}
+
+.node-end {
+  border-color: #dc3545;
+  background: linear-gradient(135deg, #f8d7da 0%, #f5c6cb 100%);
+}
+
+.node-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.node-icon {
+  font-size: 18px;
+  flex-shrink: 0;
+}
+
+.node-label {
+  flex: 1;
+  font-weight: 600;
+  font-size: 14px;
+  color: #333;
+  word-break: break-word;
+}
+
+.node-label-input {
+  flex: 1;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  padding: 4px 8px;
+  font-size: 14px;
+  font-weight: 600;
+  background: white;
+}
+
+.node-delete-btn {
+  background: #dc3545;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 24px;
+  height: 24px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.2s ease;
+  flex-shrink: 0;
+}
+
+.node-delete-btn:hover {
+  background: #c82333;
+}
+
+.node-connections {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+}
+
+.branch-connections {
+  display: flex;
+  gap: 8px;
+  width: 100%;
+}
+
+.add-connection-btn {
+  background: #6c757d;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 6px 12px;
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  flex: 1;
+}
+
+.add-connection-btn:hover {
+  background: #5a6268;
+  transform: scale(1.05);
+}
+
+.add-connection-btn.true-branch {
+  background: #28a745;
+}
+
+.add-connection-btn.true-branch:hover {
+  background: #218838;
+}
+
+.add-connection-btn.false-branch {
+  background: #dc3545;
+}
+
+.add-connection-btn.false-branch:hover {
+  background: #c82333;
+}
+
+.node.selected {
+  border-color: #007bff;
+  box-shadow: 0 0 0 2px rgba(0, 123, 255, 0.25);
+  transform: translateY(-2px);
+}
+
+@keyframes nodeAppear {
+  from {
+    opacity: 0;
+    transform: scale(0.8) translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+/* Animation for new nodes */
+.node {
+  animation: nodeAppear 0.3s ease-out;
+}
+
+@keyframes nodeAppear {
+  from {
+    opacity: 0;
+    transform: scale(0.8) translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+/* Dragging styles */
+.node.dragging {
+  z-index: 1000;
+  transform: scale(1.05);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+  opacity: 0.9;
+}
+
+.node {
+  user-select: none;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+}
+
+.node:active {
+  cursor: grabbing;
+}
+/* Sibling controls */
+.sibling-controls {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  gap: 8px;
+  opacity: 0;
+  transition: opacity 0.2s ease;
+}
+
+.node:hover .sibling-controls {
+  opacity: 1;
+}
+
+.sibling-btn {
+  background: #17a2b8;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 28px;
+  height: 28px;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.sibling-btn:hover {
+  background: #138496;
+  transform: scale(1.1);
+}
+
+.sibling-btn.left {
+  left: -40px;
+}
+
+.sibling-btn.right {
+  right: -40px;
+}
+
+.node-container {
+  position: relative;
+}

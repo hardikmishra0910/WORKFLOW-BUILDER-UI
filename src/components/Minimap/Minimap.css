@@ -1,0 +1,51 @@
+.minimap {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  background: white;
+  border: 1px solid #e1e5e9;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  z-index: 100;
+  min-width: 150px;
+  max-width: 250px;
+}
+
+.minimap-header {
+  padding: 8px 12px;
+  background: #f8f9fa;
+  border-bottom: 1px solid #e1e5e9;
+  border-radius: 8px 8px 0 0;
+}
+
+.minimap-title {
+  font-size: 12px;
+  font-weight: 600;
+  color: #495057;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.minimap-content {
+  padding: 12px;
+  background: #fafbfc;
+}
+
+.minimap-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid #e9ecef;
+  border-radius: 4px;
+  background: white;
+}
+
+.minimap-svg rect {
+  transition: opacity 0.2s ease;
+}
+
+.minimap-svg rect:hover {
+  opacity: 0.8;
+  stroke: #333;
+  stroke-width: 1;
+}
