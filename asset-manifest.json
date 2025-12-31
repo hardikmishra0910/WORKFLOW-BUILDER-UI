@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/WORKFLOW-BUILDER-UI/static/css/main.86ac7471.css",
+    "main.js": "/WORKFLOW-BUILDER-UI/static/js/main.16f05527.js",
+    "index.html": "/WORKFLOW-BUILDER-UI/index.html",
+    "main.86ac7471.css.map": "/WORKFLOW-BUILDER-UI/static/css/main.86ac7471.css.map",
+    "main.16f05527.js.map": "/WORKFLOW-BUILDER-UI/static/js/main.16f05527.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.86ac7471.css",
+    "static/js/main.16f05527.js"
+  ]
+}
